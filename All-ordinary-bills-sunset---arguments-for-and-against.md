@@ -6,6 +6,10 @@ All ordinary Bills automatically expire after two Assembly terms. The Cabinet mu
 
 # Motivation for change
 
+The motivation for change is primarily in holding a strong level of distrust in both politicians and voters to protect freedoms. We are drowning in a quickly rising tidal wave of legislation that seeks to control all aspect of our lives. There are so many laws now. that nobody knows them and it is said that we all break some laws multiple times per day.
+
+This proposal is the only means that can reverse this situation completely. Instead of the state building collections of legislation to control our lives, the laws must be continually reviewed and renewed. 
+
 # Arguments for change
 
 ## Keeps the volume of laws low
