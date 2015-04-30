@@ -41,12 +41,24 @@ Because each legislative year has limited time to pass laws, the Cabinet and Ass
 
 ## Works well with a great proposal for taxation
 
+Joshmh has a great idea for financing the PA that ties in beautifully with this proposed change. Each Bill (new and reintroduction) must include a budget for the lifetime of the passed Bill. If the Bill passes, then the tax is levied and the legislation is funded capped to the budgeted amount passed with the Bill. PA overhead to run the Assembly etc is also in a Bill similarly which means that the extra Finance Bill in the constitution can removed.
+
 ## Has a high degree of protection against growth of the state
+
+## Promotes stability
 
 # Arguments against change
 
 ## Places a too high burden on civilians
 
+Agree that if Cabinets and Assemblies look to grow the law books then this might be an issue. We need to make the burden on the politicians much worse than the citizenry.
+
 ## Possibly creates a situation where necessary laws sunset before they can be renewed leading to lawlessness 
+
+Unlikely situation. A Cabinet failing to reintroduce a fundamental law like the Crimes Act, could be threatened with impeachment by the Assembly as they could if at the last second they introduced a trojan horse into fundamental laws. Worst case, the judiciary can rule in the most serious of cases by reference to the Bill of Rights and the Constitution both of which protect property rights.
+
+## Studying the law becomes a moving target
+
+If you reject the argument that laws that are frequently reviewed tend to be less controversial and therefore less likely to change then you hold this counter argument to be true - that by allowing change, change will happen and knowledge of the law will erode.
 
 # Other considerations
