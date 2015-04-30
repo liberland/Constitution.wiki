@@ -20,16 +20,8 @@ All ordinary Bills automatically expire after two Assembly terms. The Cabinet mu
 
 # Arguments against change
 
-## Foo bar
+## Places a too high burden on civilians
 
-*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-
-*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-
-## Foo bar
-
-*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-
-*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+## Possibly creates a situation where necessary laws sunset before they can be renewed leading to lawlessness 
 
 # Other considerations
