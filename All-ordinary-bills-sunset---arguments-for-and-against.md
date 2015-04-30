@@ -8,17 +8,15 @@ All ordinary Bills automatically expire after two Assembly terms. The Cabinet mu
 
 # Arguments for change
 
-## Foo bar
+## Keeps the volume of laws low
 
-*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+## Keeps laws relevant
 
-*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+## Supports high quality laws
 
-## Foo bar
+## Works well with a great proposal for taxation
 
-*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-
-*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+## Has a high degree of protection against growth of the state
 
 # Arguments against change
 
