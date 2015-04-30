@@ -22,11 +22,22 @@ During the course of the year the Cabinet reintroduces the Bill as presented. It
 
 ## Keeps the volume of laws low
 
-By requiring that
+It takes time to pass laws and if the PA is busy renewing the important ones that have passed in earlier Assemblies then they are less likely to be out looking for more problems to solve and grow the state. 
+
+This is very important. To be moral, the laws should be understandable and known by the population. If there are tens of thousands of them going back generations, then nobody can ever know them all. It's death by a thousand cuts. The proposed change requires that everyone know the law since each must renew it ca every eight years.
+
 
 ## Keeps laws relevant
 
+If the citizenry can only veto new laws then the volume of laws will grow. Changing times will lead to new laws. The Assembly or the Judiciary have no incentive to repeal old ones. When laws come up for renewal then with possible veto in hand the citizens can decide. We think that keeping a politician around just because we liked him 50 years ago is a bad thing, while should we accept this with laws. 
+
+No more laws prohibiting the firing of muskets after dark, more than two steam engines per family, or compulsory eye of newt to be taken in event of bad vapours.
+
+This and the former argument both work to strengthen and absolutely legitimise the rule of law. Only the proposed change can both absolutely guarantee that laws are both known to the population and relevant to the population.
+
 ## Supports high quality laws
+
+Because each legislative year has limited time to pass laws, the Cabinet and Assembly are more likely to use the time wisely and pass laws that maximise value. If passing laws is cheap and easy then the quality is low. Putting a price, in the form of spending precious time, on law making demands that laws be high value and efficient.
 
 ## Works well with a great proposal for taxation
 
