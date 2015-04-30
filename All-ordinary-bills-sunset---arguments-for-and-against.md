@@ -8,15 +8,30 @@ All ordinary Bills automatically expire after two Assembly terms. The Cabinet mu
 
 # Arguments for change
 
-Argument 1: Foo bar
-Counter argument 1:
+## Foo bar
 
-Argument 2: Foo bar
-Counter argument 2:
+*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+## Foo bar
+
+*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
 
 # Arguments against change
 
-Argument 3: Foo bar
-Counter argument 3:
+## Foo bar
+
+*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+## Foo bar
+
+*Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+
+*Counter Argument* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
 
 # Other considerations
