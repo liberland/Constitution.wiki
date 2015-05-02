@@ -43,6 +43,10 @@ Because each legislative year has limited time to pass laws, the Cabinet and Ass
 
 Joshmh has a [great idea](https://github.com/liberland/constitution/issues/16#issuecomment-96406115) for financing the PA that ties in beautifully with this proposed change. Each Bill (new and reintroduction) must include a budget for the lifetime of the passed Bill. If the Bill passes, then the tax is levied and the legislation is funded capped to the budgeted amount passed with the Bill. PA overhead to run the Assembly etc is also in a Bill similarly which means that the extra Finance Bill in the constitution can removed.
 
+One major advantage of this idea is that taxes become explicitly agreed upon contracts. In fact, it may eventually be possible for a voter to fund the government directly at the time of voting from his voting app, using Bitcoin. The voting app would show a running total of money pledged for all laws the voter is voting on, and he can adjust the numbers as he sees fit.
+
+Each invoice paid by the government would be required to specify the laws which authorize it. The government's accounting software would keep a running total of money paid out from each law.
+
 ## Has a high degree of protection against growth of the state
 
 ## Promotes stability
