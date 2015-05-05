@@ -65,4 +65,44 @@ Unlikely situation. A Cabinet failing to reintroduce a fundamental law like the 
 
 If you reject the argument that laws that are frequently reviewed tend to be less controversial and therefore less likely to change then you hold this counter argument to be true - that by allowing change, change will happen and knowledge of the law will erode.
 
-# Other considerations
+
+# Counter-arguments
+
+## Lack of stability
+
+Laws must be stable. This is the basic rule. Expiring laws make the whole legal system shaking and training legal staff virtually impossible.
+
+## Poor international image 
+
+Other states and international organisation will not treat seriously any state whose judiciary might stop exist because the relevant law expires.
+
+## Numerous safeguards already in place 
+
+The idea is to use an extensive Bill of Rights to restrict the areas which the government can legislate on:
+- the Cabinet is the only entity capable of proposing a Bill
+- the Cabinet can propose a Bill only once a year upon the State of the Republic speech
+- very limited areas of competence of the Assembly
+- referendum veto
+
+## Routine argument 
+
+If every Assembly has to confirm all laws or otherwise they expire, they will be confirming them as a routine, no one will even bother to read what they are confirming or if forced to read, to analyse whether they are well written - because they wont be able to modify them because they do not have power to initiate legislative procedure. In 10 years all that will be left from this idea is a ceremony on the first day of a new term wherein everyone votes 'yes' to confirm all laws in existence. 
+
+## Restricted areas of competence laws result in necessary laws
+
+It is safe to assume that there will be no completely useless laws passed in the future (because of restricted areas of competence), only those which will get partly obsolete but considering the fact that the Assembly has no power to modify, they all will have no choice but to vote yes on all of them, because all of them will still be partly useful - they wont veto laws which are at least partly needed.
+
+## No guarantee the Assembly will make sure that all necessary laws are renewed in time
+
+No guarantee the Assembly will do the right thing and vote yes on an urgent law that is due to expire. We distrust the government why would we trust that they will be diligent enough to take care of expiring laws which are still important?
+
+
+# Alternatives
+
+## Referendum to rescind laws
+
+Instead of sunset clauses the citizens can be empowered to rescind any law whatsoever in a referendum triggered by a request of 3% of population any time.
+
+## Sunset clause on taxation Bills only.
+
+Sunset clauses can be mandatory in Bills which levy tax burdens only.
