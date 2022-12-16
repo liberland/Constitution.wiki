@@ -1,4 +1,5 @@
 Constitution of Liberland
+========
 
 Preamble
 ========
@@ -860,43 +861,51 @@ Section 2: Head of State
 
 Pursuant to the wisdom that an owner tends to keep the affairs of their Property in better order than a hireling would, and following the customs common amongst nations, there shall be one  President to fulfill the role of the Head of State in Liberland.
 
-1.
+### Art. 100: Selection of the President
 
-### Selection of the President
+§ 1
 
 To ensure that the President shall always be amongst those who have the most to lose should ill fortune befall the land and the most to gain with her prosperity, they shall not be appointed into office by a popular election. Instead, the Senators shall select the President from among their members.
+
+§ 2
 
 The President shall swear/affirm the following to the Senate and the People of Liberland:
 
 "I do solemnly swear/affirm that I will faithfully execute the Office of the President and will to the best of my ability, preserve, protect, and defend the Constitution of the Free Republic of Liberland. I will treat all that occurs in Liberland as if it happened to my estate and will do my utmost to leave a more prosperous and happy country to my successor."
 
-1.
+### Art. 101: Presidential Terms
 
-### Presidential Terms
+§ 1
 
 The President shall be selected for a term of twenty consecutive Election Terms. One person may only be selected as a president for two consecutive terms and four terms over their lifetime. A person can only be re-selected for their third term after at least forty consecutive Election Terms spent out of the office of the President.
 
+§ 2
+
 The President and the Vice Presidents shall resign their offices upon being voted into a public office or becoming an Agent of the Government in any capacity.
+
+§ 3
 
 Should the President be found permanently unable to perform his or her duties for objective reasons of health or for personal reasons, the Senate shall petition the Supreme Court to dismiss the President.
 
-1.
+### Art. 102: Vice Presidents
 
-### Vice Presidents
+§ 1
 
 1) The President shall appoint two Senators to be First and Second Vice Presidents. The President may replace a Vice President at will, without citing reasons.
 
 2) Any decision made by the President needs to be confirmed by either of the Vice Presidents, or it will be invalid.
 
+§ 2
+
 The Vice Presidents will, upon being selected, swear/affirm their oath:
 
 "I solemnly swear/affirm that I will faithfully execute the Office of the Vice President and will to the best of my ability, preserve, protect, and defend the Constitution of the Free Republic of Liberland. I will do my utmost to follow and represent my President faithfully and to the best of my ability."
 
+§ 3
+
 Where the President should be confirmed as temporarily incapable of performing their duties, the Vice Presidents shall assume those duties for the duration of this incapability. 
 
-1.
-
-### Powers of the President
+### Art. 103: Powers of the President
 
 1) The President shall exercise power to:
 
@@ -914,61 +923,50 @@ f) lead the Liberland Defence Forces should those be formed.
 
 2) As they traditionally pertain to the function of the Head of State, which rests solely on the President, the President shall not be required to obtain the confirmation of their Vice Presidents concerning the powers to represent Liberland on the international stage and to bestow honors and awards.
 
-1.
-
-### Emergency Powers 
+### Art. 104: Emergency Powers 
 
 1) In a dire crisis requiring the swift actions of the Territorial Defence Forces, the Senate can issue a vote to allow the President to lead the Liberland Defence Forces without the need for confirmation by the Vice Presidents.
 
 2) Where the Vice Presidents should find themselves assuming the duties of the President or on delegation, they shall decide on the powers mentioned in this Article as they would on any other powers.
 
-Book 8
-======
-
-Amendments and Final Provisions
+Book 8: Amendments and Final Provisions
 ===============================
 
-Section 1
----------
-
-Amendments
+Section 1: Amendments
 ----------
 
-1.
-
-### Amendments 
+### Art. 105: Amendments 
 
 All Amendments that add new provisions to the Constitution shall be published in this section of the Constitution. Amendments that change existing provisions shall be incorporated into the respective Book of the Constitution.
 
-1.
-
-### Core Provisions of the Constitution 
+### Art. 106: Core Provisions of the Constitution 
 
 No Amendment shall take away from the Principles of Book One or from the Individual Rights in the Bill of Rights. Book 2 shall not be changed by Amendment to increase State powers or scope. 
 
-1.
+### Art. 107: Constitutional Convention
 
-### Constitutional Convention
+§ 1
 
 The Congress may motion to propose a Constitutional Convention by a ⅔ majority. Where this proposal is seconded by the Senate and the President, the motion becomes a regular Constitutional Amendment referendum. 
 
-A Constitutional Convention shall commence in the Election Term following the Election Term in which the Constitutional Convention proposal is adopted.. 
+§ 2
+
+A Constitutional Convention shall commence in the Election Term following the Election Term in which the Constitutional Convention proposal is adopted.
+
+§ 3
 
 1) Upon adopting the Constitutional Convention proposal, the Government, the Senate and the President shall without delay propose at least seven delegates, henceforth the "Delegate Proposal". The people shall vote on these delegates in a Referendum. All delegates shall have an equal voice in a Constitutional Convention.
 
 2) Where the Delegate Proposal is not accepted, the Government, the Senate and the President shall without delay propose another set of delegates and so can any Citizen. Where no Delegate Proposal is adopted within the span of four consecutive Election Terms, it will be as if the Constitutional Convention took place without any Constitutional Amendments being adopted.
 
+§ 4
+
 The Constitutional Convention shall be solely empowered to propose Constitutional Amendments for adoption or rejection in a regular Constitutional Amendment Referendum, but it may prepare Constitutional Amendments to any Book and regarding any topic, including the changing of the basic principle of Liberland. The Constitutional Convention shall function for up to eight consecutive Election Terms after the Election Term in which the Delegate Proposal is accepted.
 
-Section 2
----------
-
-Final Provisions
+Section 2 Final Provisions
 ----------------
 
-1.
-
-### Passage of this Constitution
+### Art. 108: Passage of this Constitution
 
 This Constitution has been submitted by the Cabinet on ...
 
@@ -976,8 +974,6 @@ This Constitution has been adopted by the Referendum ... 
 
 This Constitution has passed the Senate on ...
 
-1.
-
-### Legal Force 
+### Art. 109: Legal Force 
 
 This Constitution gains legal force from ... onwards in perpetuity.
