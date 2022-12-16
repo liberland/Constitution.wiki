@@ -6,26 +6,27 @@ Preamble
 We, the free people of this world, in order to protect our right to Life, to our Property, and to secure Liberty for ourselves and for future generations, do establish this Constitution of the Republic of Liberland.
 
 Book 1
-======
 
 Basic Principles
 ================
 
 Section 1
----------
 
 Philosophy
 ----------
+
 
 Art. 1
 ### Self-Sovereignty
 
 We affirm that every human being has sole, undivided, and absolute sovereignty over their Person; their body, and their mind. 
 
+
 Art. 2
 ### Property
 
 This relationship between the human being and their Person shall be called Property, and it shall be afforded the highest degree of protection by everyone and for everyone equally.
+
 
 Art. 3
 ### Human Action
