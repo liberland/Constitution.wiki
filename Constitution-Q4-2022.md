@@ -458,11 +458,13 @@ Once elected, members of Congress shall form the Congress of Liberland, hencefor
 
 The Legislative shall adopt a Congress Law governing the voting and the order of proceedings in Congress. Where the Law remains silent, Congress shall make its decisions by a simple majority vote where each Member of Congress shall have equal voting rights.
 
-1.
+### Art. 55: Members of Congress
 
-### Members of Congress
+§ 1
 
 The Congress Law shall set the number of the Members of Congress, but there shall be no fewer than seven Members of Congress and no more than two hundred and one.
+
+§ 2
 
 Members of Congress shall take the Oath of Office upon election: 
 
@@ -474,43 +476,43 @@ Section 3
 Powers of Congress
 ------------------
 
-1.
-
-### Legislative Initiative
+### Art. 56: Legislative Initiative
 
 1) The main purpose of the Congress shall be to propose Regulations, including Laws, International Treaty Ratifications, Constitutional Amendments, and Amendments to Regulations or the motions to strike out Regulations.
 
 2) Laws and other motions proposed by Congress shall be easier to pass through the Referendum than popular proposals. The Referendum Law shall set up the details. 
 
-1.
+### Art. 57: Amending the Constitution
 
-### Amending the Constitution
+§ 1
 
 Where there is no other way to achieve a sufficient level of protection for the individual and their property rights, under extraordinary circumstances, Congress may propose a Referendum to update this Constitution by means of a Constitutional Amendment.
+
+§ 2
 
 1) The Constitutional Amendment shall be the only way to change the Constitution, and the sole purpose of a Constitutional Amendment shall be to make a change in the Constitution.
 
 2) Bills proposed as Constitutional Amendments but materially not seeking to amend the Constitution shall be likewise null and void.
 
+§ 3
+
 Passing a Bill in a Referendum concerning a Constitutional Amendment shall require a double supermajority of no less than a ⅔ majority of voters and also no less than ⅔ of their votes.
 
-1.
+### Art. 58: Cancelling Referenda
 
-### Cancelling Referenda
+§ 1
 
 The Congress shall, by a vote of a two-thirds majority, have the power to cancel any Referendum it should deem as frivolous, malicious, going against the purposes of Liberland, or where the proposal is likely aimed at or is likely to have as one of its results limitation of individual liberty. 
 
+§ 2
+
 The Congress shall publish binding, reasonable recommendations accompanying each Cancellation, citing why it was issued. Congress shall allow the proposal to pass if the re-submitted proposal is amended to satisfy the recommendations. 
 
-1.
-
-### Appointing Supreme Court Justices
+### Art. 59: Appointing Supreme Court Justices
 
 Congress shall appoint Supreme Court Justices. The appointment shall be made without unnecessary delays as soon as a Supreme Court Justice seat is vacant.
 
-1.
-
-### Appointing the Prime Minister
+### Art. 60: Appointing the Prime Minister
 
 1) Whenever the Prime Minister's seat is vacant, Congress shall appoint a new Prime Minister without delay. 
 
@@ -518,11 +520,13 @@ Congress shall appoint Supreme Court Justices. The appointment shall be made wit
 
 3) The Prime Minister shall be a Member of Congress at the time of their appointment and shall be appointed by the Congress for a tenure of twenty consecutive Election Terms, which may be repeated once. 
 
-1.
+### Art. 61: Dismissing Cabinet Members
 
-### Dismissing Cabinet Members
+§ 1
 
 Congress shall have the power to Dismiss a Prime Minister with a ⅔ majority vote. Dismissing the Prime Minister does not mean that the other Ministers have to resign. 
+
+§ 2
 
 Congress shall likewise have the power to dismiss individual Ministers, with the same tally required to effect the dismissal of a Prime Minister. 
 
@@ -532,9 +536,7 @@ Book 5
 Executive Power
 ===============
 
-1.
-
-### Mandate of the Executive
+### Art. 62: Mandate of the Executive
 
 The Executive shall:
 
@@ -562,15 +564,11 @@ k) nominate the General Prosecutor and the other Prosecutors; and
 
 l) supervise all Agents of the Executive Branch of the Administration.
 
-1.
-
-### Organs of the Executive
+### Art. 63: Organs of the Executive
 
 The Executive shall be organized hierarchically, and all offices and employees of the Executive, henceforth "Agents", shall be directly or indirectly subordinate to the Cabinet as the supreme organ of the Executive.
 
-1.
-
-### The Cabinet
+### Art. 64: The Cabinet
 
 The Cabinet shall be formed and led by the Prime Minister, who shall be the Head of the Cabinet and the Government. The Cabinet shall be responsible to Congress. 
 
@@ -578,9 +576,7 @@ The Cabinet shall be formed and led by the Prime Minister, who shall be the Head
 
 2) The Prime Minister, as well as the Congress, may dismiss a minister. When the Prime Minister dismisses a Minister, they shall accompany their decision with a well-reasoned opinion as to why such a motion is necessary.
 
-1.
-
-### Ministries
+### Art. 65: Ministries
 
 There shall be the following Ministries:
 
@@ -592,9 +588,7 @@ c) Ministry of Interior, to keep order in the land and to make the environment a
 
 a) Ministry of Justice shall maintain and develop the legal system to uphold individual liberty and property rights and to safeguard the fundamental rights; it shall assist the Judicial Power to be ever more independent, just, professional, and efficient.
 
-1.
-
-### Regulations of the Executive
+### Art. 66: Regulations of the Executive
 
 The Executive shall issue Regulations to
 
@@ -618,45 +612,53 @@ Section 1
 Property Rights and Human Dignity
 ---------------------------------
 
-1.
+### Art. 67: Sovereignty of Property
 
-### Sovereignty of Property
+§ 1
 
 The Government shall not restrict the use of the private property of Persons as long as that use conforms with the Non-Aggression Principle or with binding norms of public international law.
 
+§ 2
+
 Property owners shall have the right to establish rules of conduct for every Person on the Property, other than Agents who act strictly pursuant to and within the limits of the Law. They shall likewise have the right to exclude others from their Property.
+
+§ 3
 
 No Person shall have their private property confiscated without their informed consent as long as it has been acquired lawfully and used lawfully. Any Property shall be assumed to have been obtained and used lawfully unless proven otherwise. The final arbiter in disputes regarding this matter shall be the Judiciary.  
 
+§ 4
+
 Liberland shall be held liable for Property damage caused by its Agents acting contrary to this Constitution or Law.
 
-1.
+### Art. 68: Right of Personal Integrity
 
-### Right of Personal Integrity
+§ 1
 
 1) All Persons shall have the full and sovereign right in the free control and the free disposition of their mind, body, and conscience. 
 
 2) All Persons shall be seen as responsible and capable of acting and comprehending the consequences of their actions unless proven otherwise. The final judge in case of doubt shall be the Judiciary.
 
+§ 2
+
 1) The Government shall not infringe upon the integrity of a natural Person in any way without first obtaining their full and informed consent. 
 
 2) Where obtaining full and informed consent should prove impossible or where there is an urgent, present, and sufficiently dire need to protect the life, liberty or property of others, the Government, in particular through the Executive Power, can only act upon the integrity of a natural Person based on a mandate given by Law or upon a Decision of the Judiciary.
 
-1.
-
-### Freedom of Movement
+### Art. 69: Freedom of Movement
 
 1) Every Liberlander shall have the right to move freely within the territory of Liberland, to freely leave it, enter it, and to freely dwell in it. 
 
 2) The free movement of other Persons may be restricted only by law, and only where not doing so should represent a clear and present danger to the Persons and Property in Liberland. 
 
-1.
+### Art. 70: Right to Privacy
 
-### Right to Privacy
+§ 1
 
 1) The Government shall not violate the right of the people to be secure in their persons, houses, papers, and effects against unreasonable searches and seizures, except where based on a Warrant issued by the Judiciary. 
 
 2) The same shall apply to any kind of surveillance of communication or activities. The Government shall never contract a private party or another government to perform such activities.
+
+§ 2
 
 The Judiciary shall only issue Warrants of search, seizure, or surveillance upon probable cause, particularly describing the place to be searched and the persons or things to be seized, as well as the reason for the search or seizure. 
 
@@ -666,27 +668,23 @@ Section 2
 Rights to Defend Oneself and One's Property
 -------------------------------------------
 
-1.
-
-### Right of Self-Defence
+### Art. 71: Right of Self-Defence
 
 1) All Persons shall have the right to defend themselves, their Property, and their Constitutional Rights. 
 
 2) All Persons shall also be free to defend others under a direct and real threat against initiators of aggression. 
 
-### Right to Bear Arms
+### Art. 72: Right to Bear Arms
 
 The right of Liberland citizens to keep and bear arms shall not be infringed. All adult, able-minded Liberland citizens of 18 years or older with no violent criminal record shall have the right to own, manufacture, sell, transfer, transport, and bear arms fit for personal defense. 
 
-### Right to Collective Defence
+### Art. 73: Right to Collective Defence
 
 1) Should circumstances demand it, all Persons shall be free to jointly defend their Property by protecting the Land, the airspace, the territorial waters, all Liberland vessels and vehicles, and all Liberlanders collectively against threats. 
 
 2) The Legislative and the Executive shall aid and abet this effort when deemed necessary, and to that end, the Government shall organize the Liberland Defence Force. This force shall be composed of armed and unarmed Agents voluntarily protecting the Land against aggression or natural disasters to preserve life and Property.
 
-1.
-
-### Freedom from Military Service
+### Art. 74: Freedom from Military Service
 
 Liberland shall have no standing army, and no Persons shall be conscripted for military purposes. In situations of an objective and immediate danger, Liberlanders shall be expected, but not obligated by force of Law, to contribute to the common defence to the best of their ability.
 
@@ -696,27 +694,25 @@ Section 3
 Fundamental Freedoms
 --------------------
 
-1.
+### Art. 75: Freedom of Commerce
 
-### Freedom of Commerce
+§ 1
 
 1) All persons shall have the right to engage in commerce, offering goods and services to others, as long as the goods or services and the way they are offered conform to the Non-Aggression Principle and the binding norms of public international law.
 
 2) The Legislative or the Executive shall not interfere with the validity and/or the content of any contract that fulfills this Article's requirements, nor shall they impose licensing or similar schemes upon Liberlanders wishing to engage in commerce that should restrict their ability to do so.
 
+§ 2
+
 1) As long as they can legally enter Liberland, Liberlanders shall be free to do business as individuals in their name and at their own risk by the sole virtue of their natural personhood. 
 
 2) All Persons engaging in commerce shall also be directly entitled to form partnerships and do business as individuals under the partnership's name, likewise without any administrative hindrances.
 
-1.
-
-### Freedom of Speech
+### Art. 76: Freedom of Speech
 
 All Persons shall be free to speak or otherwise express their thoughts without fear of punishment, as long as that expression conforms in its manner and purpose to the Non-Aggression Principle. They shall likewise have the right to petition the Government without fear of punishment.
 
-1.
-
-### Freedom of Expression
+### Art. 77: Freedom of Expression
 
 The Government shall conduct no regulation of printed materials, radio, television, the Internet or any other medium of exchange of information, except for where the materials provably, clearly, and directly violate the Non-Aggression Principle, the purposes of the Government, binding norms of public international law or where the information was gathered in violation of the Right to Privacy.
 
