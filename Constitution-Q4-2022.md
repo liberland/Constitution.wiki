@@ -49,8 +49,7 @@ A Person shall not act upon a Property of which they are not the owner without t
 
 A Person in breach of this Non-Aggression Principle shall bear the risks and consequences of their actions.
 
-Art. 9
-### Right to Defend Against Aggression
+### Art. 9: Right to Defend Against Aggression
 
 Everyone shall allow Persons to protect their Property and, with the owner's agreement, also the Property of others from infringement which constitute a breach of the Non-Aggression Principle.
 
@@ -60,8 +59,7 @@ Section 2
 Sole Basis for Centralized Authority
 ------------------------------------
 
-Art. 10
-### The Public Defender of Property
+### Art. 10: The Public Defender of Property
 
 To resolve situations where the Non-Aggression Principle is not observed or where there is a real risk of property damage or destruction, the people appoint a centralized authority to function as the public protector of Property rights where owners are unable to defend their property, liberty or life effectively.
 
@@ -70,13 +68,11 @@ Art. 11
 
 The centralized authority shall be able, where necessity requires this and only to the extent as required by circumstance, to infringe on the property rights of others by limiting them in the minimal fashion necessary to resolve the given situation.
 
-Art. 12
-### Liberland
+### Art. 12: Liberland
 
 The sole public protector of Property rights shall be the State of Liberland, henceforth, "Liberland."  
 
-Art. 13
-### Structure of Liberland
+### Art. 13: Structure of Liberland
 
 1) Liberland shall form organs that shall be set up hierarchically, and each shall perform specific functions, henceforth "the Government." 
 
@@ -94,13 +90,11 @@ Section 1
 Defining Principles
 -------------------
 
-Art. 14
-### Structure of the Government
+### Art. 14: Structure of the Government
 
 The Government shall be democratic in nature, organization, conduct, and governing philosophy. Its powers shall be divided into Legislative, Executive, and Judiciary powers.
 
-Art. 15
-### Actions of the Government
+### Art. 15: Actions of the Government
 
 1) The Government shall only perform such actions to which it is empowered, directly or indirectly, by this Constitution. 
 
@@ -108,18 +102,15 @@ Art. 15
 
 3) The basic unit for governmental timekeeping shall be an election term of the representative legislative body of ninety days, henceforth "Election Term."
 
-Art. 16
-### Financing the Government
+### Art. 16: Financing the Government
 
 The Government and all its organs and activities shall be financed in accordance with the Non-Aggression Principle, based on contractual relationships such as voluntary, project-based taxation.
 
-Art. 17
-### Balanced Budget
+### Art. 17: Balanced Budget
 
 The Government's budget shall be kept in surplus or, at minimum, balanced. The Government shall not incur debts.
 
-Art. 18
-### Treasury
+### Art. 18: Treasury
 
 1) The Treasury of Liberland shall be managed by the Government but owned by the Liberland. 
 
@@ -131,8 +122,7 @@ Section 2
 Governmental Powers
 -------------------
 
-Art. 19
-### Lawmaking
+### Art. 19: Lawmaking
 
 1) To fulfill the purpose of the Government in a regulated and orderly manner, the Legislative shall establish Laws, binding rules that inform human action and guide the people to act in accordance with the Non-Aggression Principle. 
 
@@ -140,25 +130,21 @@ Art. 19
 
 3) Where there is a conflict between a Law and a provision in this Constitution, the constitutional provision shall prevail. 
 
-Art. 20
-### Governance
+### Art. 20: Governance
 
 The Executive shall consist of experts managing the day-to-day affairs of Liberland governance. It shall apply Laws and other Regulations and any other measures necessary to fulfill the purpose of Liberland.
 
-Art. 21
-### Regulating 
+### Art. 21: Regulating 
 
 1) The Executive shall expand upon these rules set out in Laws and create auxiliary rules within limits and based on mandates given expressly by the Legislative. These rules, lower in authority than this Constitution and Laws, shall be called Regulations.  
 
 2) Regulations shall be lower in legal force than the Laws or the Constitution. An illegal or unconstitutional provision in a Regulation shall always be invalid.
 
-Art. 22
-### Rule of Law
+### Art. 22: Rule of Law
 
 The Government shall obey its own Regulations, Laws, and this Constitution. 
 
-Art. 23
-### Dispute Resolution
+### Art. 23: Dispute Resolution
 
 1) The Judiciary shall answer relevant questions and resolve disputes under this Constitution, under Law, and in international matters.
 
@@ -168,8 +154,7 @@ a) Warrants, temporary instruments regulating what is necessary to bring resolut
 
 b) Verdicts represent the decision in a particular case and shall be binding in perpetuity where they gain legal force.
 
-Art. 24
-### Enforcement
+### Art. 24: Enforcement
 
 § 1
 
@@ -181,8 +166,7 @@ Art. 24
 
 The Legislative shall designate specific governmental organizations tasked with enforcement and shall set the rules and limits for enforcement. It shall ensure that as few Agents as possible and only those for whom it is absolutely necessary should bear this power.
 
-Art. 25
-### Use of Arms
+### Art. 25: Use of Arms
 
 The Government shall only use, acquire, own, possess or equip its Agents with weapons and other defensive and offensive equipment which Persons who habitually and lawfully dwell in Liberland, henceforth "Liberlanders," might use privately and without restrictions to effect self-defense or collective defense.
 
@@ -192,37 +176,31 @@ Section 3
 Constitutional Policies
 -----------------------
 
-Art. 26
-### Good Neighbour Policy
+### Art. 26: Good Neighbour Policy
 
 Liberland shall, in all matters, strive to be a good neighbor to its fellow sovereign States and individuals living in other countries and places in the world. 
 
-Art. 27
-### Striving towards Peace
+### Art. 27: Striving towards Peace
 
 Liberland shall strive to maintain peace with all its neighbors individually and with the international community in its entirety.
 
-Art. 28
-### Neutrality
+### Art. 28: Neutrality
 
 1) Liberland's peaceful orientation and non-participation in conflicts, whether between States, within States, or otherwise, shall be a guiding principle for the Government.
 
 2) The initiation of violence shall be prohibited. However, nothing in this paragraph shall be construed as prohibiting legitimate collective defense as specified in the Bill of Rights.
 
-Art. 29
-### Commitment to International Law
+### Art. 29: Commitment to International Law
 
 1) Norms of public international law binding Liberland, whether by Treaty or otherwise, shall have direct legal force, and the Government shall always act within its boundaries.
 
 2) Where a conflict should occur between the norms of this Constitution and a norm of public international law that binds Liberland, the norm of public international law shall apply, except when it conflicts with this Constitution, and this conflict proves irreconcilable by interpretation or negotiation.
 
-Art. 30
-### Protection of Cultural and Natural Heritage
+### Art. 30: Protection of Cultural and Natural Heritage
 
 The Government shall identify and protect the natural and cultural heritage of Liberland, both on land and in its waters and waterways. It shall, when acting, take concern for the welfare of the soil, and the plant and animal life, both on land and in water, as well as for the overall ecosystem and each biome. 
 
-Art. 31
-### Public-Private Partnerships
+### Art. 31: Public-Private Partnerships
 
 1) The Government shall not possess a monopoly on the provision of services which the Constitution or the Law allot to it or its branches, henceforth "Public Service," allowing private subjects to provide those same services.  
 
@@ -240,39 +218,33 @@ Section 1
 Courts
 ------
 
-1.
-
-### Judicial Power
+### Art. 32: Judicial Power
 
 The power of the Judiciary shall extend to all cases between any parties arising within the jurisdiction of Liberland; under this Constitution, the Law, or any to Liberland binding norm of public international law.
 
-1.
-
-### Hierarchy of Courts
+### Art. 33: Hierarchy of Courts
 
 The Judiciary shall be vested in one Supreme Court, and in other, lower Courts such as Persons or the Administration may from time to time establish.  
 
-1.
-
-### Precedents
+### Art. 34: Precedents
 
 1) All verdicts of the Supreme Court shall be binding upon the parties to the process and upon all lower Courts on the point of law in all future proceedings. 
 
 2) Other Courts, including private courts, shall be bound by their verdicts or verdicts made by Courts superior to them in the Judiciary hierarchy.
 
-1.
+### Art. 35: Recourse
 
-### Recourse
+§ 1
 
 Where a party to a case presented to the Judiciary claims a provision in a Law or other Regulation relevant to a case to be in breach of this Constitution, the Court shall examine the claim. Where the claim is justified, the Court shall provide Recourse against that provision by setting it aside for the case.
+
+§ 2
 
 1) After the final verdict in a case where a Court provided Recourse gains legal force, the last Court to have heard the case shall inform the Legislative or the Executive of the breach of this Constitution and shall issue binding recommendations on how to resolve the breach. 
 
 2) Should the offending provision not be amended to resolve the breach, it shall lose its legal force at the end of the Election Term after the Election Term in which the final verdict gained legal force.
 
-1.
-
-### Establishing and Abolishing Courts
+### Art. 36: Establishing and Abolishing Courts
 
 1) The Legislative shall establish and abolish Courts by means of Law. 
 
@@ -284,17 +256,13 @@ Section 2
 The Supreme Court
 -----------------
 
-1.
-
-### The Justices of the Supreme Court
+### Art. 37: The Justices of the Supreme Court
 
 The Supreme Court shall be composed of three Judges: one Chief Justice of the Supreme Court, henceforth "Chief Justice," and two other Justices of the Supreme Court. 
 
 Supreme Court Justices shall be current or former Judges with an excellent professional reputation and moral character and known adherents of the values on which this Constitution stands. They shall be nominated by the Legislative and appointed by the President.
 
-1.
-
-### Original Jurisdiction of the Supreme Court
+### Art. 38: Original Jurisdiction of the Supreme Court
 
 The Supreme Court shall have the inherent jurisdiction in the following types of cases:
 
@@ -312,19 +280,19 @@ f) The review of any Regulation, public or private, setting moral standards and 
 
 g) The review, upon a motion made by the Legislative or the Executive, of constitutional conformity of any motion, policy, or regulatory document made by the Guardians.
 
-1.
+### Art. 39: Constitutionality of Legislative Proposals
 
-### Constitutionality of Legislative Proposals
+§ 1
 
 The Supreme Court shall have the power to examine any proposed Law or Regulation for its conformity with the Constitution. The Supreme Court shall issue binding recommendations where the Regulation is deemed unconstitutional. Without working the recommendations in, the Regulation shall not be adopted.
+
+§ 2
 
 1) Taking up a proposed Law or Regulation for the examination shall suspend the Legislative or Executive process of adoption until the Supreme Court reaches a decision. In case of a decision that the Law or Regulation conforms to this Constitution, the process may continue where it was suspended.
 
 2) The Examination shall take at maximum ⅓ of the Election Term; where this time passes without a decision, the examination shall end, and it shall be as if no Examination was conducted.
 
-1.
-
-### Appellate jurisdiction of the Supreme Court
+### Art. 40: Appellate jurisdiction of the Supreme Court
 
 The Supreme Court shall have the appellate jurisdiction of the last instance from all the Liberland Courts on the point of law, material or procedural irregularity, and severity of the sentence. The Supreme Court shall be able to attract or refuse any case at will, thereby to exercise this appellate jurisdiction. 
 
@@ -334,29 +302,33 @@ Section 3
 Judges
 ------
 
-1.
+### Art. 41: Judges
 
-### Judges
+§ 1
 
 Judges of all the Courts in Liberland shall be independent. They shall keep their office for life or until they should be declared incapable of performing the duties of their office by the Supreme Court, until their dismissal or until resignation.
 
+§ 2
+
 No Person shall hold the office of a Judge while holding another office in the Legislative or the Executive.
 
-1.
+### Art. 42: Appointment of Judges
 
-### Appointment of Judges
+§ 1
 
 The Executive shall nominate the Judges of the Courts that the Government has ordained and established and submit them for Appointment by the President.
 
+§ 2
+
 Other Courts shall nominate their Judges by way of their internal procedure and submit them for Appointment by the President.
+
+§ 3
 
 Upon their appointment, all Judges, including the Supreme Court Justices and Judges of non-State courts, shall swear/affirm the following Oath of Office:
 
 ''I solemnly swear/affirm that I will administer justice equally to the poor and the rich. I will faithfully and impartially discharge and perform all the duties incumbent upon me as a Judge under the Constitution, the Laws of Liberland, and in the service of the Liberty and self-determination of all human beings everywhere."
 
-1.
-
-### Judicial immunity
+### Art. 43: Judicial immunity
 
 No Judge of any Court shall be arrested for any period whatsoever unless pursuant to a Warrant issued by the Chief Justice of the Supreme Court under extreme circumstances where there is a direct threat to others or where vital evidence may be destroyed.
 
@@ -366,9 +338,7 @@ Section 4
 Criminal Justice
 ----------------
 
-1.
-
-### Criminal Process
+### Art. 44: Criminal Process
 
 Crimes shall be the most serious amongst all delicts and shall afford the severest of punishment. 
 
@@ -376,17 +346,17 @@ Crimes shall be the most serious amongst all delicts and shall afford the severe
 
 2) The Criminal Process shall be set up in ways that allow the Court to establish matters of fact, particularly guilt and punishment, to the highest degree of certainty attainable. 
 
-1.
-
-### State Monopoly on Criminal Justice
+### Art. 45: State Monopoly on Criminal Justice
 
 State Courts established by Law shall be the only organs capable of deciding on the guilt and punishment regarding a criminal delict. 
 
-1.
+### Art. 46: Prosecutors
 
-### Prosecutors
+§ 1
 
 Investigative actions and the prosecution of criminal delicts shall be entrusted to the General Prosecutor. Law may establish other Prosecutor Offices. A Prosecutor shall be nominated by the Executive and appointed by the President for a term of ten consecutive Election Terms.
+
+§ 2
 
 Upon their appointment, all Prosecutors shall swear/affirm the following Oath of Office:
 
@@ -404,27 +374,29 @@ Section 1
 Citizenship
 -----------
 
-1.
-
-### Citizenship
+### Art. 47: Citizenship
 
 The Legislative shall be composed of certain  Persons who, upon proving their lasting commitment to Liberland, shall have the right to enact Regulations upon themselves and others, even against the recipients' will or without asking for their consent, but only within the strict limits of this Constitution. These Persons shall be known as Citizens.
 
-1.
+### Art. 48: Obtaining Citizenship
 
-### Obtaining Citizenship
+§ 1
 
- Citizenship shall be gained by a Person accepting upon themselves the duties that citizenship entails in ways prescribed by the Legislative. Upon becoming a Citizen, an Applicant shall swear/affirm the following oath:
+Citizenship shall be gained by a Person accepting upon themselves the duties that citizenship entails in ways prescribed by the Legislative. Upon becoming a Citizen, an Applicant shall swear/affirm the following oath:
 
 I swear/affirm that I will respect the Freedom and the Property of others. I will not take from my fellow citizens and human beings what is rightfully theirs, not by my own hand, nor by a State or by any other powers. I will follow the Constitution of Liberland and its Law and bear true allegiance to the Nation. I will live and let others live, in the spirit of true Liberty [optional, so help me God].
 
+§ 2
+
 A Person born to a Citizen shall have a right to become a Citizen of Liberland, and they shall have to accept the obligations that citizenship entails and swear/affirm the oath at that point. 
 
-1.
+### Art. 49: Non-consensual democracy
 
-### Non-consensual democracy
+§ 1
 
 Citizens shall be able to derogate from the Non-Aggression Principle to allow other non-consensual forms of democracy to take place in Liberland when circumstances require it.
+
+§ 2
 
 1) The Legislative shall standardly operate employing instruments of direct democracy, whereby Citizens directly decide the affairs of the State. 
 
@@ -436,9 +408,9 @@ Section 2
 Direct Democracy
 ----------------
 
-1.
+### Art. 50: Referendum
 
-### Referendum
+§ 1
 
 1) The general, all-purpose democratic instrument in Liberland shall be the Referendum. 
 
@@ -446,25 +418,21 @@ Direct Democracy
 
 3) The Referendum shall be the sole organ in Liberland empowered to adopt and amend Laws. 
 
+§ 2
+
 1) The Legislative shall adopt a Referendum Law setting up clear and reasonable rules for organizing the Referendum and for the adoption and rejection of proposals. 
 
 2) The Referendum Law may set up a system where Citizens vote with voting tokens which they obtain in a transparent and predictable manner that does not have the character of discrimination. 
 
-1.
-
-### Proposing Laws
+### Art. 51: Proposing Laws
 
 Any Citizen shall have the right to propose Bills within the constraints of this Constitution. They shall submit the Bill to the Referendum so that the Citizens may decide whether to adopt or reject it. 
 
-1.
-
-### Passing Laws
+### Art. 52: Passing Laws
 
 Bills for Laws shall be passed by a majority of at least 50 percent of votes cast plus one vote. The specific voting requirements shall be set out in the Referendum Law.
 
-1.
-
-### Public Veto
+### Art. 53: Public Veto
 
 1)  Where Referendum rules stipulate inequality of votes between citizens, the Referendum Law shall enable a special form of Referendum called the Public Veto, where each citizen shall have one vote, and none shall be excluded from the vote. 
 
@@ -476,13 +444,17 @@ Section 2
 Representative democracy
 ------------------------
 
-1.
+### Art. 54: Congress
 
-### Congress
+§ 1
 
 Every Election Term, Citizens shall choose from amongst themselves members of Congress to represent them for the next Election Term. 
 
+§ 2
+
 Once elected, members of Congress shall form the Congress of Liberland, henceforth: "the Congress". Congress shall be the main and the most authoritative organ of representative democracy in Liberland.
+
+§ 3
 
 The Legislative shall adopt a Congress Law governing the voting and the order of proceedings in Congress. Where the Law remains silent, Congress shall make its decisions by a simple majority vote where each Member of Congress shall have equal voting rights.
 
