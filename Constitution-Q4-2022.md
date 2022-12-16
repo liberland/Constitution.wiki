@@ -17,38 +17,32 @@ Section 1
 Philosophy
 ----------
 
-1.
-
+Art. 1
 ### Self-Sovereignty
 
 We affirm that every human being has sole, undivided, and absolute sovereignty over their Person; their body, and their mind. 
 
-1.
-
-Property
+Art. 2
+### Property
 
 This relationship between the human being and their Person shall be called Property, and it shall be afforded the highest degree of protection by everyone and for everyone equally.
 
-1.
-
+Art. 3
 ### Human Action
 
 We affirm that a human being is uniquely able to act by their Person.
 
-1.
-
+Art. 4
 ### Appropriation of Objects
 
 Where a Person who acts and adds value to something in the world, be it a thing, an animal, or any other controllable natural phenomenon, henceforth: "Object," which is as of yet unowned by another Person, that Object shall become the Property of the acting Person.
 
-1.
-
+Art. 5
 ### Property in Objects
 
 A Person shall be free to act on their Property as they see fit, use it, relinquish it, destroy it or transfer it for the good of a different Person.
 
-1.
-
+Art. 6
 ### Non-Perishable Nature of Property
 
 A Person shall be acknowledged as the owner of their Property for as long as they see fit, and the rights of the owner towards the object of their Property shall not diminish nor disappear with the passage of time alone.
@@ -59,20 +53,17 @@ Section 2
 Rules of Conduct
 ----------------
 
-1.
-
+Art. 7
 ### Non-Aggression Principle
 
 A Person shall not act upon a Property of which they are not the owner without the owner's express permission, except when necessary to remedy a situation in which that owner has infringed Property rights of other people or violated a promise binding in Property. 
 
-1.
-
+Art. 8
 ### Consequences of Aggression
 
 A Person in breach of this Non-Aggression Principle shall bear the risks and consequences of their actions.
 
-1.
-
+Art. 9
 ### Right to Defend Against Aggression
 
 Everyone shall allow Persons to protect their Property and, with the owner's agreement, also the Property of others from infringement which constitute a breach of the Non-Aggression Principle.
@@ -83,31 +74,27 @@ Section 2
 Sole Basis for Centralized Authority
 ------------------------------------
 
-1.
-
+Art. 10
 ### The Public Defender of Property
 
 To resolve situations where the Non-Aggression Principle is not observed or where there is a real risk of property damage or destruction, the people appoint a centralized authority to function as the public protector of Property rights where owners are unable to defend their property, liberty or life effectively.
 
-1.
-
-Sole Power of the Centralized Authority
+Art. 11
+### Sole Power of the Centralized Authority
 
 The centralized authority shall be able, where necessity requires this and only to the extent as required by circumstance, to infringe on the property rights of others by limiting them in the minimal fashion necessary to resolve the given situation.
 
-1.
-
+Art. 12
 ### Liberland
 
 The sole public protector of Property rights shall be the State of Liberland, henceforth, "Liberland."  
 
-1.
-
+Art. 13
 ### Structure of Liberland
 
-Liberland shall form organs that shall be set up hierarchically, and each shall perform specific functions, henceforth "the Government." 
+1) Liberland shall form organs that shall be set up hierarchically, and each shall perform specific functions, henceforth "the Government." 
 
-Besides the Government, Liberland shall award the foremost amongst its supporters and heroes a seat in the Senate, the Guardian of the Republic. The Senators shall ensure that the Government serves as the public defender of property and as nothing more.
+2) Besides the Government, Liberland shall award the foremost amongst its supporters and heroes a seat in the Senate, the Guardian of the Republic. The Senators shall ensure that the Government serves as the public defender of property and as nothing more.
 
 Book 2
 ======
@@ -121,36 +108,31 @@ Section 1
 Defining Principles
 -------------------
 
-1.
-
+Art. 14
 ### Structure of the Government
 
 The Government shall be democratic in nature, organization, conduct, and governing philosophy. Its powers shall be divided into Legislative, Executive, and Judiciary powers.
 
-1.
-
+Art. 15
 ### Actions of the Government
 
-The Government shall only perform such actions to which it is empowered, directly or indirectly, by this Constitution. 
+1) The Government shall only perform such actions to which it is empowered, directly or indirectly, by this Constitution. 
 
-The Government shall be run online using the instruments it designates, enabling it to effectively, securely, and transparently act according to this Constitution.
+2) The Government shall be run online using the instruments it designates, enabling it to effectively, securely, and transparently act according to this Constitution.
 
-The basic unit for governmental timekeeping shall be an election term of the representative legislative body of ninety days, henceforth "Election Term."
+3) The basic unit for governmental timekeeping shall be an election term of the representative legislative body of ninety days, henceforth "Election Term."
 
-1.
-
+Art. 16
 ### Financing the Government
 
 The Government and all its organs and activities shall be financed in accordance with the Non-Aggression Principle, based on contractual relationships such as voluntary, project-based taxation.
 
-1.
-
+Art. 17
 ### Balanced Budget
 
 The Government's budget shall be kept in surplus or, at minimum, balanced. The Government shall not incur debts.
 
-1.
-
+Art. 18
 ### Treasury
 
 1) The Treasury of Liberland shall be managed by the Government but owned by the Liberland. 
@@ -163,58 +145,57 @@ Section 2
 Governmental Powers
 -------------------
 
-1.
-
+Art. 19
 ### Lawmaking
 
-To fulfill the purpose of the Government in a regulated and orderly manner, the Legislative shall establish Laws, binding rules that inform human action and guide the people to act in accordance with the Non-Aggression Principle. 
+1) To fulfill the purpose of the Government in a regulated and orderly manner, the Legislative shall establish Laws, binding rules that inform human action and guide the people to act in accordance with the Non-Aggression Principle. 
 
-Laws shall be second in power only to this Constitution, capable of binding all branches of the Government, Liberland as a whole, and any Persons within Liberland's jurisdiction.
+2) Laws shall be second in power only to this Constitution, capable of binding all branches of the Government, Liberland as a whole, and any Persons within Liberland's jurisdiction.
 
-Where there is a conflict between a Law and a provision in this Constitution, the constitutional provision shall prevail. 
+3) Where there is a conflict between a Law and a provision in this Constitution, the constitutional provision shall prevail. 
 
-1.
-
+Art. 20
 ### Governance
 
 The Executive shall consist of experts managing the day-to-day affairs of Liberland governance. It shall apply Laws and other Regulations and any other measures necessary to fulfill the purpose of Liberland.
 
-1.
-
+Art. 21
 ### Regulating 
 
-The Executive shall expand upon these rules set out in Laws and create auxiliary rules within limits and based on mandates given expressly by the Legislative. These rules, lower in authority than this Constitution and Laws, shall be called Regulations.  
+1) The Executive shall expand upon these rules set out in Laws and create auxiliary rules within limits and based on mandates given expressly by the Legislative. These rules, lower in authority than this Constitution and Laws, shall be called Regulations.  
 
-Regulations shall be lower in legal force than the Laws or the Constitution. An illegal or unconstitutional provision in a Regulation shall always be invalid.
+2) Regulations shall be lower in legal force than the Laws or the Constitution. An illegal or unconstitutional provision in a Regulation shall always be invalid.
 
-1.
-
+Art. 22
 ### Rule of Law
 
 The Government shall obey its own Regulations, Laws, and this Constitution. 
 
-1.
-
+Art. 23
 ### Dispute Resolution
 
-The Judiciary shall answer relevant questions and resolve disputes under this Constitution, under Law, and in international matters.
+1) The Judiciary shall answer relevant questions and resolve disputes under this Constitution, under Law, and in international matters.
 
-To this end, the Judiciary shall use the following instruments:
+2) To this end, the Judiciary shall use the following instruments:
 
 a) Warrants, temporary instruments regulating what is necessary to bring resolution to a particular case or to safeguard the property rights of actors involved or, exceptionally, third parties; and
 
 b) Verdicts represent the decision in a particular case and shall be binding in perpetuity where they gain legal force.
 
+Art. 24
 ### Enforcement
+
+§ 1
 
 1) The Judiciary shall, through the Executive, enforce compliance with this Constitution, Laws, and Regulations, as well as with Judiciary decisions. 
 
 2) The Executive shall only use coercive measures where no other means should clearly suffice. Non-lethal instruments shall be preferred over the use of lethal ones wherever possible. 
 
-1.
+§ 2
 
 The Legislative shall designate specific governmental organizations tasked with enforcement and shall set the rules and limits for enforcement. It shall ensure that as few Agents as possible and only those for whom it is absolutely necessary should bear this power.
 
+Art. 25
 ### Use of Arms
 
 The Government shall only use, acquire, own, possess or equip its Agents with weapons and other defensive and offensive equipment which Persons who habitually and lawfully dwell in Liberland, henceforth "Liberlanders," might use privately and without restrictions to effect self-defense or collective defense.
@@ -225,47 +206,41 @@ Section 3
 Constitutional Policies
 -----------------------
 
-1.
-
+Art. 26
 ### Good Neighbour Policy
 
 Liberland shall, in all matters, strive to be a good neighbor to its fellow sovereign States and individuals living in other countries and places in the world. 
 
-1.
-
+Art. 27
 ### Striving towards Peace
 
 Liberland shall strive to maintain peace with all its neighbors individually and with the international community in its entirety.
 
-1.
-
+Art. 28
 ### Neutrality
 
 1) Liberland's peaceful orientation and non-participation in conflicts, whether between States, within States, or otherwise, shall be a guiding principle for the Government.
 
 2) The initiation of violence shall be prohibited. However, nothing in this paragraph shall be construed as prohibiting legitimate collective defense as specified in the Bill of Rights.
 
-1.
-
+Art. 29
 ### Commitment to International Law
 
-Norms of public international law binding Liberland, whether by Treaty or otherwise, shall have direct legal force, and the Government shall always act within its boundaries.
+1) Norms of public international law binding Liberland, whether by Treaty or otherwise, shall have direct legal force, and the Government shall always act within its boundaries.
 
-Where a conflict should occur between the norms of this Constitution and a norm of public international law that binds Liberland, the norm of public international law shall apply, except when it conflicts with this Constitution, and this conflict proves irreconcilable by interpretation or negotiation.
+2) Where a conflict should occur between the norms of this Constitution and a norm of public international law that binds Liberland, the norm of public international law shall apply, except when it conflicts with this Constitution, and this conflict proves irreconcilable by interpretation or negotiation.
 
-1.
-
+Art. 30
 ### Protection of Cultural and Natural Heritage
 
 The Government shall identify and protect the natural and cultural heritage of Liberland, both on land and in its waters and waterways. It shall, when acting, take concern for the welfare of the soil, and the plant and animal life, both on land and in water, as well as for the overall ecosystem and each biome. 
 
-1.
-
+Art. 31
 ### Public-Private Partnerships
 
-The Government shall not possess a monopoly on the provision of services which the Constitution or the Law allot to it or its branches, henceforth "Public Service," allowing private subjects to provide those same services.  
+1) The Government shall not possess a monopoly on the provision of services which the Constitution or the Law allot to it or its branches, henceforth "Public Service," allowing private subjects to provide those same services.  
 
-Where private subjects provide Public Services, they shall be required to adopt the Government's purpose and respect Fundamental Rights.
+2) Where private subjects provide Public Services, they shall be required to adopt the Government's purpose and respect Fundamental Rights.
 
 Book 3
 ======
