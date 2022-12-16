@@ -35,10 +35,7 @@ A Person shall be free to act on their Property as they see fit, use it, relinqu
 
 A Person shall be acknowledged as the owner of their Property for as long as they see fit, and the rights of the owner towards the object of their Property shall not diminish nor disappear with the passage of time alone.
 
-Section 2
----------
-
-Rules of Conduct
+Section 2: Rules of Conduct
 ----------------
 
 ### Art. 7: Non-Aggression Principle
@@ -53,10 +50,7 @@ A Person in breach of this Non-Aggression Principle shall bear the risks and con
 
 Everyone shall allow Persons to protect their Property and, with the owner's agreement, also the Property of others from infringement which constitute a breach of the Non-Aggression Principle.
 
-Section 2
----------
-
-Sole Basis for Centralized Authority
+Section 2: Sole Basis for Centralized Authority
 ------------------------------------
 
 ### Art. 10: The Public Defender of Property
@@ -78,16 +72,10 @@ The sole public protector of Property rights shall be the State of Liberland, he
 
 2) Besides the Government, Liberland shall award the foremost amongst its supporters and heroes a seat in the Senate, the Guardian of the Republic. The Senators shall ensure that the Government serves as the public defender of property and as nothing more.
 
-Book 2
-======
-
-Liberland Government
+Book 2: Liberland Government
 ====================
 
-Section 1
----------
-
-Defining Principles
+Section 1: Defining Principles
 -------------------
 
 ### Art. 14: Structure of the Government
@@ -116,10 +104,7 @@ The Government's budget shall be kept in surplus or, at minimum, balanced. The G
 
 2) Wherever there is a surplus of at least three times the modus of the budgets for the last five years, that surplus shall be distributed to the Senate according to their share and to the People of Liberland to each according to their merit.
 
-Section 2
----------
-
-Governmental Powers
+Section 2: Governmental Powers
 -------------------
 
 ### Art. 19: Lawmaking
@@ -170,10 +155,7 @@ The Legislative shall designate specific governmental organizations tasked with 
 
 The Government shall only use, acquire, own, possess or equip its Agents with weapons and other defensive and offensive equipment which Persons who habitually and lawfully dwell in Liberland, henceforth "Liberlanders," might use privately and without restrictions to effect self-defense or collective defense.
 
-Section 3
----------
-
-Constitutional Policies
+Section 3: Constitutional Policies
 -----------------------
 
 ### Art. 26: Good Neighbour Policy
@@ -206,16 +188,10 @@ The Government shall identify and protect the natural and cultural heritage of L
 
 2) Where private subjects provide Public Services, they shall be required to adopt the Government's purpose and respect Fundamental Rights.
 
-Book 3
-======
-
-Judicial Power
+Book 3: Judicial Power
 ==============
 
-Section 1
----------
-
-Courts
+Section 1: Courts
 ------
 
 ### Art. 32: Judicial Power
@@ -250,10 +226,7 @@ Where a party to a case presented to the Judiciary claims a provision in a Law o
 
 2) A Court may only be abolished where its continued existence represents a direct and clear threat to the Constitution and its principles. 
 
-Section 2
----------
-
-The Supreme Court
+Section 2: The Supreme Court
 -----------------
 
 ### Art. 37: The Justices of the Supreme Court
@@ -296,10 +269,7 @@ The Supreme Court shall have the power to examine any proposed Law or Regulation
 
 The Supreme Court shall have the appellate jurisdiction of the last instance from all the Liberland Courts on the point of law, material or procedural irregularity, and severity of the sentence. The Supreme Court shall be able to attract or refuse any case at will, thereby to exercise this appellate jurisdiction. 
 
-Section 3
----------
-
-Judges
+Section 3: Judges
 ------
 
 ### Art. 41: Judges
@@ -332,10 +302,7 @@ Upon their appointment, all Judges, including the Supreme Court Justices and Jud
 
 No Judge of any Court shall be arrested for any period whatsoever unless pursuant to a Warrant issued by the Chief Justice of the Supreme Court under extreme circumstances where there is a direct threat to others or where vital evidence may be destroyed.
 
-Section 4
----------
-
-Criminal Justice
+Section 4: Criminal Justice
 ----------------
 
 ### Art. 44: Criminal Process
@@ -362,16 +329,10 @@ Upon their appointment, all Prosecutors shall swear/affirm the following Oath of
 
 ''I do solemnly swear/affirm that I will administer justice and do equal right to the poor and the rich. I will ensure that victims of crimes are given a measure of restitution of what has been unjustly taken from them. I will faithfully and impartially discharge and perform all the duties incumbent upon me as a Prosecutor under the Constitution, the Laws of Liberland, and in the service of the Liberty and self-determination of all Persons everywhere."
 
-Book 4
-======
-
-Legislative Power
+Book 4: Legislative Power
 =================
 
-Section 1
----------
-
-Citizenship
+Section 1: Citizenship
 -----------
 
 ### Art. 47: Citizenship
@@ -402,10 +363,7 @@ Citizens shall be able to derogate from the Non-Aggression Principle to allow ot
 
 2) To give recourse to those who wish to be represented by others in politics, there shall be a system of Representative Democracy complementing direct democracy.
 
-Section 2
----------
-
-Direct Democracy
+Section 2: Direct Democracy
 ----------------
 
 ### Art. 50: Referendum
@@ -438,10 +396,7 @@ Bills for Laws shall be passed by a majority of at least 50 percent of votes cas
 
 2) Public Veto shall serve to repeal Laws and other Regulations and to dismiss Judges, the President, the Vice-Presidents, or other officials as the Law stipulates.
 
-Section 2
----------
-
-Representative democracy
+Section 2: Representative democracy
 ------------------------
 
 ### Art. 54: Congress
@@ -470,10 +425,7 @@ Members of Congress shall take the Oath of Office upon election: 
 
 "I solemnly swear/affirm that I will faithfully execute the Office of a Member of the Congress and will to the best of my ability preserve, protect and defend the Constitution of the Republic of Liberland."
 
-Section 3
----------
-
-Powers of Congress
+Section 3: Powers of Congress
 ------------------
 
 ### Art. 56: Legislative Initiative
@@ -530,10 +482,7 @@ Congress shall have the power to Dismiss a Prime Minister with a ⅔ majority vo
 
 Congress shall likewise have the power to dismiss individual Ministers, with the same tally required to effect the dismissal of a Prime Minister. 
 
-Book 5
-======
-
-Executive Power
+Book 5: Executive Power
 ===============
 
 ### Art. 62: Mandate of the Executive
@@ -600,16 +549,10 @@ c) to govern the inner workings of the Administration.
 
 Regulations shall be based on Laws and shall be issued within the framework of specific legal provisions.
 
-Book 6
-======
-
-Bill of Rights
+Book 6: Bill of Rights
 ==============
 
-Section 1
----------
-
-Property Rights and Human Dignity
+Section 1: Property Rights and Human Dignity
 ---------------------------------
 
 ### Art. 67: Sovereignty of Property
@@ -662,10 +605,7 @@ Liberland shall be held liable for Property damage caused by its Agents acting c
 
 The Judiciary shall only issue Warrants of search, seizure, or surveillance upon probable cause, particularly describing the place to be searched and the persons or things to be seized, as well as the reason for the search or seizure. 
 
-Section 2
----------
-
-Rights to Defend Oneself and One's Property
+Section 2: Rights to Defend Oneself and One's Property
 -------------------------------------------
 
 ### Art. 71: Right of Self-Defence
@@ -688,10 +628,7 @@ The right of Liberland citizens to keep and bear arms shall not be infringed. Al
 
 Liberland shall have no standing army, and no Persons shall be conscripted for military purposes. In situations of an objective and immediate danger, Liberlanders shall be expected, but not obligated by force of Law, to contribute to the common defence to the best of their ability.
 
-Section 3
----------
-
-Fundamental Freedoms
+Section 3: Fundamental Freedoms
 --------------------
 
 ### Art. 75: Freedom of Commerce
@@ -714,19 +651,19 @@ All Persons shall be free to speak or otherwise express their thoughts without f
 
 ### Art. 77: Freedom of Expression
 
+§ 1
+
 The Government shall conduct no regulation of printed materials, radio, television, the Internet or any other medium of exchange of information, except for where the materials provably, clearly, and directly violate the Non-Aggression Principle, the purposes of the Government, binding norms of public international law or where the information was gathered in violation of the Right to Privacy.
+
+§ 2
 
 The Government shall not prohibit anyone from making and owning recordings of conversations or events in which a Person participates.
 
-1.
-
-### Freedom of Assembly
+### Art. 78: Freedom of Assembly
 
 All Persons shall have the right to assemble peaceably.
 
-1.
-
-### Freedom of Association
+### Art. 79: Freedom of Association
 
 1) All Persons shall have the right to associate or transact with any other person or refuse to associate or transact with any other person for any reason. Persons shall always retain their right to leave any association. 
 
@@ -736,15 +673,10 @@ All Persons shall have the right to assemble peaceably.
 
 No Law shall regulate an establishment or abolishing of religion, or prohibiting the free exercise thereof; nor shall Regulations be made restricting marriage between adults provided it is based on their own free will and Informed Consent.
 
-Section 4
----------
-
-Right to Justice
+Section 4: Right to Justice
 ----------------
 
-1.
-
-### Equality Before Law
+### Art. 80: Equality Before Law
 
 1) All persons shall be equal before the Law and in rights and responsibilities as far as their personhood is concerned. 
 
@@ -752,11 +684,13 @@ Right to Justice
 
 3) The Law shall respect no privileges nor special statuses awarded to persons, natural or otherwise, beyond what is stipulated in this Constitution.
 
-1.
+### Art. 81: Due Process
 
-Due Process
+§ 1
 
 Where any branch of the Government makes any decision regarding the rights and duties of Persons, it shall hear both parties. It shall resolve the matter without unnecessary delay. It shall act fairly and impartially and at least uphold principles of due process and fair hearing.
+
+§ 2
 
 1) In a process against a Person regarding a delict, the Government shall offer the parties, in particular the defendant, a higher level of protection, at least upholding the principles of the due criminal process and fair hearing commonly accepted in civilized countries. 
 
@@ -764,180 +698,166 @@ Where any branch of the Government makes any decision regarding the rights and d
 
 3) Decisions concerning guilt and punishment shall be only made upon evidence substantiating the decision beyond a reasonable doubt.
 
-1.
-
-### Prohibition of Cruel and Unusual Punishments
+### Art. 82: Prohibition of Cruel and Unusual Punishments
 
 Under no circumstances shall the Legislative set up Laws or other Regulations, the Judiciary decide, or the Executive enforce or regulate cruel or unusual punishments as these are defined under the standing public international law.
 
-1.
-
-### No Victimless Delict Shall be Prosecuted
+### Art. 83: No Victimless Delict Shall be Prosecuted
 
 No action shall be deemed a delict as long as it objectively harms no Person in Property to their life, health, or Objects.
 
-1.
-
-### No Ex-Post Facto Delicts
+### Art. 84: No Ex-Post Facto Delicts
 
 1) No action shall be later deemed a delict as long as it had not been a delict during the time it took place. 
 
 2) The Legislature shall be prohibited from enacting ex post facto Laws which harm Persons retroactively, particularly where the object would be to punish Persons for their actions,
 
-1.
+### Art. 85: Prohibition of Unlawful or Unrestricted Arrests
 
-### Prohibition of Unlawful or Unrestricted Arrests
+§ 1
 
 Persons who are lawfully convicted for delicts shall be liable to limitations of freedom which amount to labor and/or payment as obligated by Law, but only within the strict limits of the Law and based on an individual decision of the Judiciary.
+
+§ 2
 
 1) Where a Person is placed under arrest, Agents shall let that Person inform whomever they wish about the arrest and allow them to contact legal counsel, and that without delays.
 
 2) No Person shall be arrested for more than twenty-four hours without a Warrant or a charge.
 
+§ 2
+
 Agents executing arrests shall act openly and shall inform the accused about the charge and the relevant rights they are entitled to under the Constitution and other protections.
 
-1.
+### Art. 86: Equal access to public services
 
-### Equal access to public services
+§ 1
 
 No person or group of Persons shall be arbitrarily excluded from the operation of, or granted any privilege under, any Regulation; nor shall any Person be denied equal protection under this Constitution.
+
+§ 2
 
 1) The Government shall treat all Persons equally. 
 
 2) The Government shall neither promote nor suppress any such personal traits or qualities; everybody will be free to express these in their private life as long as this expression conforms with the Non-Aggression Principle.
 
-1.
+### Art. 87: Prohibition of Slavery
 
-### Prohibition of Slavery
+§ 1
 
 1) The Government shall not suffer a relationship amounting to involuntary servitude or slavery to exist in Liberland, even where such a relationship is entered voluntarily and lawfully.
 
 2) Agreements of enslavement shall be null and void. Any enslaved person shall always have the right to take back their consent to any form of enslavement and be free without any negative consequences, regardless of any previous stipulations to the contrary.
 
+§ 2
+
 Any enslaved person shall always retain the right to escape their bondage by any means necessary. The Government shall help enslaved persons escape slavery.
+
+§ 3
 
 All that applies to slavery shall also apply to situations when a Person is subjected or threatened with cruel and unusual treatment or punishments, as understood by public international law.
 
-Section 5
----------
-
-Right to Good Administration
+Section 5 Right to Good Administration
 ----------------------------
 
-1.
-
-### Right to Transparency in Public Affairs
+### Art. 88: Right to Transparency in Public Affairs
 
 1) The Government shall conduct its business openly by making all of its affairs, documents, and decision-making public unless directly pertaining to active proceedings with Persons which warrant privacy or unless immediate publication would directly lead to damage to life or Property.
 
 2) The Government shall communicate in truth backed by verifiable evidence. Where opinions are discussed, they shall be clearly labeled as such.
 
-1.
+### Art. 89: Governmental Data Protection
 
-### Governmental Data Protection
+§ 1
 
 1) The Government shall use all private personal data it collects only for the purposes for which it had been collected. The Government shall keep this data confidential and share it only with the express and informed consent of all Persons to whom the data relates, henceforth "Data Subjects." 
 
 2) Data Subjects shall not lose their rights to the data by virtue of it being under Government control.
 
+§ 2
+
 All identification documents will be issued on a consensual basis only, and they shall be tools in the hands of the document holders to facilitate their affairs. 
+
+§ 3
 
 The Government shall force no Person to register and/or share private information.
 
-1.
+### Art. 90 Freedom from Coercive Taxation
 
-### Freedom from Coercive Taxation
+§ 1
 
 1) The Government shall not impose upon Persons directly or by proxy any form of taxation or similar rules which expropriate money where the taxpayer  gives no direct and informed consent.
 
 2) The Government shall likewise neither induce nor suffer in its jurisdiction any other institution or Person to impose and unilaterally enforce taxes or tax-like measures where the taxpayer gives no direct and informed consent. 
 
+§ 2
+
 The Government shall not oblige any person to participate in any form of social insurance and/or pension scheme, nor shall it provide any financial incentive in that respect.
 
-1.
+### Art. 91: Freedom From Tolls and Duties
 
-### Freedom From Tolls and Duties
+§ 1
 
 The Government shall not impose any duty on goods, services, and/or capital imports and exports, tariffs, and other measures that should hamper the freedom of certain goods or capital on the internal market in Liberland and international trade.
 
+§ 2
+
 The Legislative shall make no Law or policies controlling the prices of goods, services, or wages. 
 
-1.
+### Art. 92: Freedom from Counterfeiting
 
-### Freedom from Counterfeiting
+§ 1
 
 The Administration shall not restrict a particular commodity from being used as money or a money-like instrument, unless the use of this commodity would be in breach of the non-aggression Principle or norms of public international law.
+
+§ 2
 
 1) There shall likewise not be a policy that sets up, enables, or encourages public central bank-like institutions in Liberland. The Government shall not manipulate interest to influence the market or engage in any other manipulative monetary policy.
 
 2) The Government shall never impair special rights or favors to financial institutions to insure deposits or protect them from bankruptcy should they not have enough assets to cover all their liabilities
 
-Book 7
-======
-
-The Guardians of the Republic
+Book 7: The Guardians of the Republic
 =============================
 
-Section 1
----------
+Section 1: The Senate
 
-The Senate
-
-1.
-
-### The Senate
+### Art. 93: The Senate
 
 1) The Citizens who hold shares of the Fund of the Republic of Liberland shall form the Senate of the Republic of Liberland, henceforth "the Senate," and they shall become its members, the Senators. 
 
 2) The purpose of the Senate shall be to supervise the happenings in the country and to act as the keeper of its financial reserves.
 
-1.
-
-### The Cancellation Power
+### Art. 94: The Cancellation Power
 
 1) The Senate shall hold the power to cancel any Referendum. When the Senate cancels a Referendum, they shall without delay publish genuine binding recommendations based on the true reasons for the cancellation. 
 
 2) The Senate shall be bound by its recommendations and shall not again Cancel a Referendum that has been adequately amended according to the Senate's binding recommendations.
 
-1.
-
-### The Veto Power
+### Art. 95: The Veto Power
 
 1) The Senate shall also have the power to strike down by a Veto any Regulation other than Law it shall deem inappropriate for the best interests of Liberland. Unlike with Laws, the Senate can strike down lower Regulations at any time.
 
 2) The Veto of the Senate shall always be reasoned out and based on a well-informed debate. The reasoned opinion shall be made public and, without delay, sent to the organ that had issued the Regulation as a set of binding recommendations for improvement. The Senate shall not veto again a Regulation re-enacted in conformity with the Senate's recommendations.
 
-1.
-
-### Financial Custodianship
+### Art. 96: Financial Custodianship
 
 1) The Senate shall hold custody over the treasury and the financial reserves of Liberland, be they liquid or otherwise, and shall have the power to stop any payment from these sources. They shall cite their reasons for this rejection. The Senate shall not stop the payment again when their binding recommendations are fully satisfied.  
 
 2) The Senate shall also hold the emergency fund of Liberland and be the owner of any as-of-yet undistributed rewards for keeping the national information systems secure.
 
-1.
-
-### Organs of Independent Oversight
+### Art. 97: Organs of Independent Oversight
 
 On their own initiative and at their own expense, the Senate may set up independent oversight organs, providing the administrative and knowledge base required for it to fulfill its powers of Guardianship. These organs shall be structured hierarchically and shall operate transparently. The Senate may assign each organ under an individual Senator or Senators.
 
-1.
-
-### Senate Self-Governance
+### Art. 98: Senate Self-Governance
 
 1) The Senate shall govern its affairs and, without delay, enact the Proceedings Guide of the Senate, a Regulation binding upon the Senate. This Regulation shall set up the decision-making rules and the proceedings of the Senate.
 
 2) The Senate may also pass lower order Regulations binding upon all the Organs of Independent Oversight.
 
-Section 2
----------
-
-Head of State
+Section 2: Head of State
 -------------
 
-1.
-
-### President
+### Art. 99: President
 
 Pursuant to the wisdom that an owner tends to keep the affairs of their Property in better order than a hireling would, and following the customs common amongst nations, there shall be one  President to fulfill the role of the Head of State in Liberland.
 
