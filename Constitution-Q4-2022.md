@@ -57,8 +57,7 @@ Section 2: Sole Basis for Centralized Authority
 
 To resolve situations where the Non-Aggression Principle is not observed or where there is a real risk of property damage or destruction, the people appoint a centralized authority to function as the public protector of Property rights where owners are unable to defend their property, liberty or life effectively.
 
-Art. 11
-### Sole Power of the Centralized Authority
+### Art. 11: Sole Power of the Centralized Authority
 
 The centralized authority shall be able, where necessity requires this and only to the extent as required by circumstance, to infringe on the property rights of others by limiting them in the minimal fashion necessary to resolve the given situation.
 
