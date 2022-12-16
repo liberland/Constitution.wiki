@@ -11,36 +11,27 @@ Book 1: Basic Principles
 Section 1: Philosophy
 ----------
 
-  
-Art. 1
-### Self-Sovereignty
+### Art. 1: Self-Sovereignty
 
 We affirm that every human being has sole, undivided, and absolute sovereignty over their Person; their body, and their mind. 
 
-  
-Art. 2
-### Property
+### Art. 2: Property
 
 This relationship between the human being and their Person shall be called Property, and it shall be afforded the highest degree of protection by everyone and for everyone equally.
 
-
-Art. 3
-### Human Action
+### Art. 3: Human Action
 
 We affirm that a human being is uniquely able to act by their Person.
 
-Art. 4
-### Appropriation of Objects
+### Art. 4: Appropriation of Objects
 
 Where a Person who acts and adds value to something in the world, be it a thing, an animal, or any other controllable natural phenomenon, henceforth: "Object," which is as of yet unowned by another Person, that Object shall become the Property of the acting Person.
 
-Art. 5
-### Property in Objects
+### Art. 5: Property in Objects
 
 A Person shall be free to act on their Property as they see fit, use it, relinquish it, destroy it or transfer it for the good of a different Person.
 
-Art. 6
-### Non-Perishable Nature of Property
+### Art. 6: Non-Perishable Nature of Property
 
 A Person shall be acknowledged as the owner of their Property for as long as they see fit, and the rights of the owner towards the object of their Property shall not diminish nor disappear with the passage of time alone.
 
@@ -50,13 +41,11 @@ Section 2
 Rules of Conduct
 ----------------
 
-Art. 7
-### Non-Aggression Principle
+### Art. 7: Non-Aggression Principle
 
 A Person shall not act upon a Property of which they are not the owner without the owner's express permission, except when necessary to remedy a situation in which that owner has infringed Property rights of other people or violated a promise binding in Property. 
 
-Art. 8
-### Consequences of Aggression
+### Art. 8: Consequences of Aggression
 
 A Person in breach of this Non-Aggression Principle shall bear the risks and consequences of their actions.
 
